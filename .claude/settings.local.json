@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv pip:*)",
+      "Bash(python -c \"import pydantic; print\\(pydantic.__version__\\)\")",
+      "Bash(.venv/Scripts/python --version)",
+      "Bash(.venv/Scripts/python -c \"import pydantic, pydantic_settings; print\\('pydantic OK:', pydantic.__version__\\)\")",
+      "Bash(python -c \"import socket; s=socket.socket\\(\\); s.settimeout\\(5\\); r=s.connect_ex\\(\\('192.168.150.101',5432\\)\\); print\\('connect_ex result:', r\\)\")",
+      "Bash(ipconfig)",
+      "Bash(python -c ':*)",
+      "Bash(findstr /i \"ipv4\")",
+      "Bash(powershell -NoProfile -Command 'Get-NetIPAddress -AddressFamily IPv4 | Where-Object {$_.IPAddress -notlike \"127.*\" -and $_.IPAddress -notlike \"169.254.*\"} | Select-Object IPAddress | Format-Table -HideTableHeaders')"
+    ]
+  }
+}
